@@ -40,6 +40,6 @@ The aim of defining different arrangements is to be able to capture real flow st
 
 In the following example, the DMD variables are the two components of the flow velocity, {_u_, _w_}, and three snapshots arrangement have been applied:
 1 snapshot every _ds_, 2 snapshots every _ds_ and 3 snapshots every _ds_.
-<img src="https://user-images.githubusercontent.com/29286764/178141388-c3ea86e1-2c3e-47fb-9410-0f095dde6d33.png" width="700" height="500">
+<img src="https://user-images.githubusercontent.com/29286764/178141896-f146c6b1-ef6f-4d91-8f03-f88f206c018b.png" width="700" height="500">
 
-Even though there is a high dispersion in the results, there is some coincidence of eigenvalues using different snapshots arrangement. This could that the associated flow structures 
+Even though there is a high dispersion in the results, there is some coincidence of eigenvalues using different snapshots arrangement. This could point to the capture of the same associated flow structure. 
