@@ -48,5 +48,12 @@ In the following example, the DMD variables are the two components of the flow v
 Even though there is a high dispersion in the results, there is some coincidence of eigenvalues using different snapshots arrangement. This could point to the capture of the same associated flow structure. 
 
 ## Boundary layer transition based on thickness growth criteria 
-Among all the developed criteria to assess boundary layer transition, there is one based on the computation of two characteristic boundary layer indicators, namely delta 1 (displacement thickness) and delta 2 (momentum thickness). The criteria states that if the Reynolds number based on any of these two characteristic lengths exceeds a threshold, then the transition is likely to occur. As they are two different lengths, there are two Reynolds numbers needed to be monitored to check whether any of them exceeds their respective threshold limit:
+Among all the developed criteria to assess boundary layer transition, there is one based on the computation of two magnitudes associated to the development of the boundary layer, the displacement thickness (delta 1) and the momentum thickness (delta 2), which are defined in the following way:
  
+<img src="https://user-images.githubusercontent.com/29286764/178311822-a39dace1-7d08-4527-828c-f843f6c96d27.PNG" width="180" height="100">
+
+The criteria states that if the Reynolds number based on any of these two characteristic lengths exceeds a threshold, then the transition is likely to occur. As they are two different lengths, there are two Reynolds numbers needed to be monitored to check whether any of them exceeds their respective threshold limit:
+
+<img src="https://user-images.githubusercontent.com/29286764/178312553-82cf5b04-a5b7-401e-8c5d-a5d37f3f6181.PNG" width="330" height="40">
+ 
+Therefore, this module of the repository implements a method to compute the indicators defined above so as to obtain the evolution of the Reynolds numbers based on each of them. Thresholds for these magnitudes must be provided in order to be able to know the exact x-location where the
