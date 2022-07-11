@@ -46,3 +46,7 @@ In the following example, the DMD variables are the two components of the flow v
 <img src="https://user-images.githubusercontent.com/29286764/178141896-f146c6b1-ef6f-4d91-8f03-f88f206c018b.png" width="700" height="500">
 
 Even though there is a high dispersion in the results, there is some coincidence of eigenvalues using different snapshots arrangement. This could point to the capture of the same associated flow structure. 
+
+## Boundary layer transition based on thickness growth criteria 
+Among all the developed criteria to assess boundary layer transition, there is one based on the computation of two characteristic boundary layer indicators, namely delta 1 (displacement thickness) and delta 2 (momentum thickness). The criteria states that if the Reynolds number based on any of these two characteristic lengths exceeds a threshold, then the transition is likely to occur. As they are two different lengths, there are two Reynolds numbers needed to be monitored to check whether any of them exceeds their respective threshold limit:
+ 
