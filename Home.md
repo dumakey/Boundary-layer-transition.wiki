@@ -56,4 +56,16 @@ The criteria states that if the Reynolds number based on any of these two charac
 
 <img src="https://user-images.githubusercontent.com/29286764/178312553-82cf5b04-a5b7-401e-8c5d-a5d37f3f6181.PNG" width="330" height="40">
  
-Therefore, this module of the repository implements a method to compute the indicators defined above so as to obtain the evolution of the Reynolds numbers based on each of them. Thresholds for these magnitudes must be provided in order to be able to know the exact x-location where the
+Therefore, this module of the repository implements a method to compute the indicators defined above so as to obtain the evolution of the Reynolds numbers based on each of them. Thresholds for these magnitudes must be provided in order to be able to know the exact x-location where transition occurs, if it does. These values depend on the problem, but they can be taken from experiments or validation studies that fit well to the case.
+
+So far, this module re-uses part of the scripting done for the previous (DMD) module in the sense that for the computation of the boundary layer thickness, it is necessary to measure the velocity evolution in the region close to the wall. Therefore, many of the methods implemented in the DMD module are used here to compute these magnitudes. 
+
+It is required first to define a grid/mesh of points close to the wall to capture the evolution of the longitudinal component of the boundary layer velocity, namely _u_. Once the grid is generated, an interpolation is done to retrieve the magnitude of _u_ at that set of points in order to compute the integrals defined above.
+
+<img src="https://user-images.githubusercontent.com/29286764/178316379-937db5e1-422a-4db1-9f5a-4d52f21523e9.png" width="600" height="500">
+
+There are other magnitudes that can also be monitored, such as temperature or pressure:
+
+<img src="https://user-images.githubusercontent.com/29286764/178317381-c271d185-394f-40d7-90fc-3668d7250d62.png" width="600" height="500">
+<img src="https://user-images.githubusercontent.com/29286764/178317410-4a7a606d-d971-459a-9757-6ba3598f0f44.png" width="600" height="500">
+
